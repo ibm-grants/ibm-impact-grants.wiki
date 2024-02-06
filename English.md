@@ -1,1 +1,2 @@
-# Access the IBM Impact Grants portal at https://ibm.versaic.com
+# Access the IBM Impact Grants portal
+Navigate to https://ibm.versaic.com
